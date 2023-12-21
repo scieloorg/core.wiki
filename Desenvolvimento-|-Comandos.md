@@ -22,13 +22,20 @@ python manage.py runscript load_journal_from_am_journal --script-args adm mex
 
 4. Atribuição de PID para os artigos da coleção scl
 ```console
-python manage.py runscript provide_pid_for_opac_xmls --script-args adm
+python manage.py runscript provide_pid_for_opac_xmls --script-args adm 1900-01-01 2023-12-21 100 1000
 ```
+sendo:
+- 100 quantidade por requisição
+- 1000 quantidade de requisições
 
 5. Atribuição de PID para os artigos da coleções usando como fonte AM
 ```console
-python manage.py runscript provide_pid_for_am_xmls --script-args adm '["mex", "chl"]'
+python manage.py runscript provide_pid_for_am_xmls --script-args adm '["mex", "chl"]' 1000 99999
 ```
+sendo 
+- 1000 a quantidade por requisição
+- 99999 o mínimo obtido após a execução do comando
+
 
 6. Nova tentativa para as falhas de atribuição de PID para os artigos
 ```console
