@@ -1,5 +1,6 @@
 # Tutorial: Como Processar a Coleta dos Periódicos do Article Meta no Wagtail com Celery Beat
 **Introdução**
+
 Este tutorial irá guiá-lo através do processo de criação e execução de uma task periódica no Wagtail usando Celery Beat. Este processo é essencial para automatizar tarefas recorrentes em seu projeto.
 
 **Passo a Passo**
