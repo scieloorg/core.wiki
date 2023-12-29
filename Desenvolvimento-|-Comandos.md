@@ -26,7 +26,7 @@ python manage.py runscript provide_pid_for_opac_xmls --script-args adm 1900-01-0
 ```
 sendo:
 - 100 quantidade por requisição
-- 1000 quantidade de requisições
+- 1000 quantidade de registros de documentos
 
 5. Atribuição de PID para os artigos da coleções usando como fonte AM
 ```console
@@ -34,7 +34,7 @@ python manage.py runscript provide_pid_for_am_xmls --script-args adm '["mex", "c
 ```
 sendo 
 - 1000 a quantidade por requisição
-- 99999 o mínimo obtido após a execução do comando
+- 99999 o mínimo de registros de documentos obtidos após a execução do comando
 
 
 6. Nova tentativa para as falhas de atribuição de PID para os artigos
