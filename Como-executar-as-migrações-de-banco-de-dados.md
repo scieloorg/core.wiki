@@ -5,5 +5,6 @@ Execução das migrações
 2. Executar no shell da aplicação django:
 
 ```console
+python manage.py makemigrations --merge
 python manage.py migrate
 ```
