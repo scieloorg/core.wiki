@@ -41,7 +41,7 @@
   "minute": "1"},
  {"task": "journal.tasks.load_journal_from_article_meta",
   "name": "Coleta de journals da fonte AM",
-  "kwargs": {, "load_data": true},
+  "kwargs": {"load_data": true},
   "description": "Coleta de journals da fonte AM",
   "priority": 1,
   "enabled": false,
