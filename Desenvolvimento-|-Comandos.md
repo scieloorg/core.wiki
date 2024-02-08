@@ -26,7 +26,7 @@ python manage.py runscript provide_pid_for_opac_xmls --script-args adm 1900-01-0
 ```
 sendo:
 - 100 quantidade por requisição
-- 1000 quantidade de registros de documentos
+- 1000 quantidade de páginas (resultando 100 x 1000 = 100000 registros)
 
 5. Atribuição de PID para os artigos da coleções usando como fonte AM
 ```console
