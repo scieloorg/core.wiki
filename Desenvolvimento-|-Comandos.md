@@ -44,7 +44,7 @@ python manage.py runscript retry_to_provide_pid_for_failed_uris --script-args ad
 
 7. Carga de artigos
 ```console
-python manage.py runscript load_articles --script-args 1
+python manage.py runscript load_articles --script-args adm
 ```
 
 ## Ordem de execução
