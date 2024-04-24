@@ -30,7 +30,6 @@ Você deverá ver o container core-solr-1 listado entre os containers ativos.
 *     Comente ou remova as linhas referentes a depends_on e links na seção do serviço oai.
 *     Na seção environment, ajuste a variável solr_url para o endereço IP da sua máquina local.
 *     Comente o container solr.
-3. Acesse o arquivo de configuração config/xoai.xml e localize a seção # Base solr index. Altere o valor para localhost para refletir a configuração do seu ambiente local.
 
 ### Iniciando o Projeto
 4. Com as configurações ajustadas, inicie o serviço OAI-PMH com o seguinte comando:
