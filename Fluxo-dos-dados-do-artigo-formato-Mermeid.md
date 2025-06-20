@@ -1,42 +1,42 @@
-```
+```mermaid
 graph TD
     %% Fontes de Dados
-    OPAC[🌐 SciELO OPAC<br/>counter_dict API]
-    AM[🗃️ ArticleMeta<br/>Legacy Collections]
+    OPAC[🌐 SciELO OPAC counter_dict API]
+    AM[🗃️ ArticleMeta Legacy Collections]
     
     %% Tasks PID Provider - Coleta
-    OPAC_TASK[📥 provide_pid_for_opac_xmls<br/>• Paginated collection<br/>• Extract metadata<br/>• Build XML URIs]
-    AM_MAIN[📥 provide_pid_for_am_xmls<br/>• 18 collections<br/>• Date control]
-    AM_COLLECTION[📥 task_provide_pid_for_am_collection<br/>• AMHarvesting<br/>• Per collection]
-    AM_ARTICLE[📥 provide_pid_for_am_article<br/>• Individual articles<br/>• pid_v2 based]
+    OPAC_TASK[📥 provide_pid_for_opac_xmls • Paginated collection • Extract metadata • Build XML URIs]
+    AM_MAIN[📥 provide_pid_for_am_xmls • 18 collections • Date control]
+    AM_COLLECTION[📥 task_provide_pid_for_am_collection • AMHarvesting • Per collection]
+    AM_ARTICLE[📥 provide_pid_for_am_article • Individual articles • pid_v2 based]
     
     %% Task Unificadora
-    XML_PROCESSOR[⚙️ task_provide_pid_for_xml_uri<br/>• Download XML<br/>• Validate content<br/>• Unified processing]
+    XML_PROCESSOR[⚙️ task_provide_pid_for_xml_uri • Download XML • Validate content • Unified processing]
     
     %% Função Core
-    CORE_FUNC[🔧 provide_pid_for_opac_and_am_xml<br/>• XML parsing<br/>• PID generation<br/>• Data validation]
+    CORE_FUNC[🔧 provide_pid_for_opac_and_am_xml • XML parsing • PID generation • Data validation]
     
     %% Banco de Dados - PID Provider
-    PID_XML[(🗄️ PidProviderXML<br/>• XML content<br/>• Metadata<br/>• proc_status: TODO)]
-    PID_REQUEST[(🗄️ PidRequest<br/>• Error tracking<br/>• Retry queue)]
-    COLLECTION_REQ[(🗄️ CollectionPidRequest<br/>• Progress tracking<br/>• Date control)]
+    PID_XML[(🗄️ PidProviderXML • XML content • Metadata • proc_status: TODO)]
+    PID_REQUEST[(🗄️ PidRequest • Error tracking • Retry queue)]
+    COLLECTION_REQ[(🗄️ CollectionPidRequest • Progress tracking • Date control)]
     
     %% Tasks Article - Processamento
-    LOAD_ARTICLES[📊 task_load_articles<br/>• Query proc_status=TODO<br/>• xmlsps.load_article()<br/>• Validation]
+    LOAD_ARTICLES[📊 task_load_articles • Query proc_status=TODO • xmlsps.load_article • Validation]
     
     %% Banco Article
-    ARTICLE[(🗄️ Article<br/>• Structured data<br/>• valid flag<br/>• sps_pkg_name)]
+    ARTICLE[(🗄️ Article • Structured data • valid flag • sps_pkg_name)]
     
     %% Tasks Article - Pós-processamento
-    MARK_DELETED[🗑️ task_mark_articles_as_deleted<br/>• Clean orphaned articles<br/>• pp_xml = None]
-    CONVERT_FORMATS[📄 task_convert_xml_to_other_formats<br/>• Generate multiple formats<br/>• PDF, HTML, etc.]
-    COMPLETE_DATA[📝 task_articles_complete_data<br/>• Fill missing fields<br/>• sps_pkg_name from pid_v3]
+    MARK_DELETED[🗑️ task_mark_articles_as_deleted • Clean orphaned articles • pp_xml = None]
+    CONVERT_FORMATS[📄 task_convert_xml_to_other_formats • Generate multiple formats • PDF, HTML, etc.]
+    COMPLETE_DATA[📝 task_articles_complete_data • Fill missing fields • sps_pkg_name from pid_v3]
     
     %% Modelos Relacionados
-    ARTICLE_FORMAT[(🗄️ ArticleFormat<br/>• Multiple formats<br/>• Generated content)]
+    ARTICLE_FORMAT[(🗄️ ArticleFormat • Multiple formats • Generated content)]
     
     %% Recovery
-    RETRY[🔄 retry_to_provide_pid_for_failed_uris<br/>• Process failed items<br/>• Error recovery]
+    RETRY[🔄 retry_to_provide_pid_for_failed_uris • Process failed items • Error recovery]
     
     %% Fluxo Principal
     OPAC --> OPAC_TASK
