@@ -1,5 +1,8 @@
 ## Procedimento para Carga de Dados no PID Provider via OPAC
 
+**Nota:** A carga dos dados do artigo de scielo.br no core é essencial para garantir os pids v3 já atribuídos
+
+
 ### **Execução da Coleta**
 
 **1. Disparar a task principal:**
