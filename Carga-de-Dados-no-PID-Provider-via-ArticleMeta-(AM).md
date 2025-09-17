@@ -1,3 +1,7 @@
+
+# CONTEÚDO DESATUALIZADO - FIXME
+
+
 ## Procedimento para Carga de Dados no PID Provider via ArticleMeta (AM)
 
 **Nota:** O ideal é os dados ingressarem ao Core pelo sistema Upload (migração ou alimentação direta).
