@@ -8,18 +8,18 @@
 1. Recarregue a página.
 1. Como resultado apagará tarefas desatualizadas e criará as substitutas.
 
-## 1. Tarefas Principais - Coleta e Carga
-
-Execute as tarefas na ordem sequencial abaixo para realizar a importação completa dos dados:
-
-### 1.1 Inicialização
+### Inicialização
 
 **Nome:** bigbang.tasks.task_start  
 **Tarefa:** bigbang.tasks.task_start  
-**Descrição:** Start  
+**Descrição:** Completa listas controladas  
 **Parâmetros:** Nenhum parâmetro adicional
 
-### 1.2 Journal
+## Tarefas de Coleta e de Carga
+
+Execute as tarefas na ordem sequencial abaixo para realizar a importação completa dos dados:
+
+### Journal
 
 #### Coleta de Journals
 
@@ -55,7 +55,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 - user_id: None
 - username: identificador do usuário
 
-### 1.3 Issue
+### Issue
 
 #### Coleta
 **Nome:** load_issue_from_article_meta  
@@ -75,7 +75,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 - user_id: None
 - username: identificador do usuário
 
-### 1.4 Article
+### Article
 
 #### Coleta de Articles
 
@@ -98,7 +98,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 
 **Nome:** task_select_articles_to_load_from_article_source  
 **Tarefa:** article.tasks.task_select_articles_to_load_from_article_source  
-**Descrição:** Process pending ArticleSources  
+**Descrição:** Process pending ArticleSources (XML proveniente do AM ou OPAC)
 **Parâmetros:**
 - username: identificador do usuário
 - user_id: None
@@ -109,7 +109,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 
 **Nome:** task_select_articles_to_load_from_pid_provider  
 **Tarefa:** article.tasks.task_select_articles_to_load_from_pid_provider  
-**Descrição:** Load articles from PidProviderXML  
+**Descrição:** Load articles from PidProviderXML (XML proveniente do Upload)  
 **Parâmetros:**
 - user_id: None
 - username: identificador do usuário
@@ -123,30 +123,17 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 - export_to_articlemeta: False
 - force_update: False
 
+### Preprints
 
-
-**Nome:** task_load_article_from_xml_endpoint  
-**Tarefa:** article.tasks.task_load_article_from_xml_endpoint  
-**Descrição:** Load article from XML endpoint  
+**Nome:** load_preprint  
+**Tarefa:** article.tasks.load_preprint  
+**Descrição:** Load preprints from OAI-PMH server  
 **Parâmetros:**
 - username: identificador do usuário
-- user_id: None
-- xml_url: None
-- source_date: None
-- force_update: False
-- auto_solve_pid_conflict: False
+- oai_pmh_preprint_uri: "https://preprints.scielo.org/index.php/scielo/oai"
 
-**Nome:** task_load_article_from_pp_xml  
-**Tarefa:** article.tasks.task_load_article_from_pp_xml  
-**Descrição:** Load article from PidProviderXML  
-**Parâmetros:**
-- pp_xml_id: None
-- user_id: None
-- username: identificador do usuário
-- export_to_articlemeta: False
-- force_update: False
 
-## 2. Tarefas de Export para ArticleMeta
+## Tarefas de Export para ArticleMeta
 
 Execute após a conclusão das tarefas de coleta e carga:
 
@@ -249,14 +236,6 @@ Execute conforme necessário para manter a integridade dos dados:
 - sps_pkg_name__isnull: True
 - article_license__isnull: True
 
-**Nome:** task_complete_article_data  
-**Tarefa:** article.tasks.task_complete_article_data  
-**Descrição:** Complete data for article  
-**Parâmetros:**
-- user_id: None
-- username: identificador do usuário
-- item_id: None
-- force_update: False
 
 **Nome:** task_select_emails_to_normalize  
 **Tarefa:** article.tasks.task_select_emails_to_normalize  
