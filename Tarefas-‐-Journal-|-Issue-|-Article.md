@@ -23,27 +23,21 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 
 #### Coleta de Journals
 
+**Nome:** Carga de dados de journals obtidos do AM para Core  
+**Tarefa:** journal.tasks.load_journal_from_article_meta  
+**Descrição:** Carga de dados de journals obtidos do AM e Core  
+**Parâmetros:**
+- load_data: False
+
+#### Carga de Journals
+
 **Nome:** Coleta de journals da fonte AM  
 **Tarefa:** journal.tasks.load_journal_from_article_meta  
 **Descrição:** Coleta de journals da fonte AM  
 **Parâmetros:**
 - load_data: True
 
-#### Carga de Journals
-
-**Nome:** Carga de dados de journals obtidos do AM e Core  
-**Tarefa:** journal.tasks.load_journal_from_article_meta  
-**Descrição:** Carga de dados de journals obtidos do AM e Core  
-**Parâmetros:**
-- load_data: False
-
-**Nome:** load_journal_from_classic_website  
-**Tarefa:** journal.tasks.load_journal_from_classic_website  
-**Descrição:** Load journals from Classic Website  
-**Parâmetros:**
-- username: identificador do usuário
-- user_id: None
-
+#### Tarefas corretivas (pós carga / reprocessamento)
 **Nome:** fetch_and_process_journal_logos_in_collection  
 **Tarefa:** journal.tasks.fetch_and_process_journal_logos_in_collection  
 **Descrição:** Fetch and process journal logos for all collections  
@@ -63,13 +57,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 
 ### 1.3 Issue
 
-**Nome:** load_issue  
-**Tarefa:** issue.tasks.load_issue  
-**Descrição:** Load issue records  
-**Parâmetros:**
-- user_id: None
-- username: identificador do usuário
-
+#### Coleta
 **Nome:** load_issue_from_article_meta  
 **Tarefa:** issue.tasks.load_issue_from_article_meta  
 **Descrição:** Load issues from ArticleMeta  
@@ -78,6 +66,14 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 - username: identificador do usuário
 - collection: None
 - limit: 100
+
+#### Carga
+**Nome:** load_issue  
+**Tarefa:** issue.tasks.load_issue  
+**Descrição:** Load issue records  
+**Parâmetros:**
+- user_id: None
+- username: identificador do usuário
 
 ### 1.4 Article
 
@@ -98,20 +94,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 - auto_solve_pid_conflict: False
 - opac_url: None
 
-**Nome:** task_select_articles_from_collection_endpoint  
-**Tarefa:** article.tasks.task_select_articles_to_load_from_collection_endpoint  
-**Descrição:** Load articles from collection endpoint  
-**Parâmetros:**
-- username: identificador do usuário
-- user_id: None
-- collection_acron: "scl"
-- from_date: "2024-01-01"
-- until_date: "2024-12-31"
-- limit: 10
-- timeout: 10
-- force_update: False
-- auto_solve_pid_conflict: False
-- opac_url: None
+#### Carga de Articles
 
 **Nome:** task_select_articles_to_load_from_article_source  
 **Tarefa:** article.tasks.task_select_articles_to_load_from_article_source  
@@ -140,14 +123,7 @@ Execute as tarefas na ordem sequencial abaixo para realizar a importação compl
 - export_to_articlemeta: False
 - force_update: False
 
-#### Carga de Articles
 
-**Nome:** load_preprint  
-**Tarefa:** article.tasks.load_preprint  
-**Descrição:** Load preprints from OAI-PMH server  
-**Parâmetros:**
-- username: identificador do usuário
-- oai_pmh_preprint_uri: "https://preprints.scielo.org/index.php/scielo/oai"
 
 **Nome:** task_load_article_from_xml_endpoint  
 **Tarefa:** article.tasks.task_load_article_from_xml_endpoint  
