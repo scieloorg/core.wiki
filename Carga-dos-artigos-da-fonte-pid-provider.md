@@ -1,3 +1,5 @@
+# CONTEÚDO DESATUALIZADO - FIXME
+
 ## Procedimento para Carga de Artigos a partir do PID Provider
 
 ### **Pré-requisitos**
