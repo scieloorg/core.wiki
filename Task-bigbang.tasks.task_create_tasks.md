@@ -1,62 +1,16 @@
-```json
-{"tasks_data": [{"task": "pid_provider.tasks.provide_pid_for_am_xmls",
-  "name": "pid_provider.tasks.provide_pid_for_am_xmls",
-  "kwargs": {},
-  "description": "Atribui pid para os artigos provenientes do AM",
-  "priority": 1,
-  "enabled": true,
-  "run_once": false,
-  "day_of_week": "4",
-  "hour": "2",
-  "minute": "1"},
- {"task": "article.tasks.load_articles",
-  "name": "article.tasks.load_articles",
-  "kwargs": {},
-  "description": "Carga de dados de article obtidos do XML (opac e AM)",
-  "priority": 1,
-  "enabled": true,
-  "run_once": false,
-  "day_of_week": "2",
-  "hour": "2",
-  "minute": "1"},
- {"task": "pid_provider.tasks.provide_pid_for_opac_xmls",
-  "name": "pid_provider.tasks.provide_pid_for_opac_xmls",
-  "kwargs": {},
-  "description": "Atribui pid para os artigos provenientes do OPAC",
-  "priority": 1,
-  "enabled": true,
-  "run_once": false,
-  "day_of_week": "1,5",
-  "hour": "2",
-  "minute": "1"},
- {"task": "journal.tasks.load_journal_from_article_meta",
-  "name": "Carga de dados de journals obtidos do AM e Core",
-  "kwargs": {"load_data": false},
-  "description": "Carga de dados de journals obtidos do AM e Core",
-  "priority": 1,
-  "enabled": false,
-  "run_once": false,
-  "day_of_week": "*",
-  "hour": "12",
-  "minute": "1"},
- {"task": "journal.tasks.load_journal_from_article_meta",
-  "name": "Coleta de journals da fonte AM",
-  "kwargs": {"load_data": true},
-  "description": "Coleta de journals da fonte AM",
-  "priority": 1,
-  "enabled": false,
-  "run_once": false,
-  "day_of_week": "*",
-  "hour": "12",
-  "minute": "1"},
- {"task": "bigbang.tasks.task_start",
-  "name": "bigbang.tasks.task_start",
-  "kwargs": {},
-  "description": "Start",
-  "priority": 1,
-  "enabled": false,
-  "run_once": false,
-  "day_of_week": "*",
-  "hour": "12",
-  "minute": "1"}]}
-```
+Acesse o menu Tasks > Periodic Tasks
+
+Edite ou crie a tarefa "task_create_tasks". Não tem parâmetros.
+
+Execute-a.
+
+Recarregue a página.
+
+Como resultado apagará tarefas desatualizadas e criará as substitutas.
+
+Para completar as listas controladas, execute a tarefa start.
+
+
+
+
+
