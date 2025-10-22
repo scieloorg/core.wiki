@@ -62,7 +62,9 @@ Para acessar as páginas do seu site Wagtail:
 ### **6. Lidando com Traduções**
 * Sempre crie as páginas inicialmente em português brasileiro. 
 * Para que a página apareça em outros idiomas (inglês e espanhol), é necessário traduzi-la manualmente. 
+
 Como traduzir uma página:
+
     1. Após criar a página em português, localize-a na listagem de páginas.
  
     2. Clique nos três pontos ao lado do nome da página para abrir o menu de opções. 
