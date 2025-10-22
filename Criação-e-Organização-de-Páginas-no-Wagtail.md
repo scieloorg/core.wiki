@@ -61,22 +61,16 @@ Para acessar as páginas do seu site Wagtail:
 
 ### **6. Lidando com Traduções**
 * Sempre crie as páginas inicialmente em português brasileiro. 
-* Para que a página apareça em outros idiomas (inglês e espanhol), é necessário traduzi-la manualmente. 
+* Para que a página apareça em outros idiomas (inglês e espanhol), é necessário traduzi-la manualmente.
 
-Como traduzir uma página:
-
-    1. Após criar a página em português, localize-a na listagem de páginas.
- 
-    2. Clique nos três pontos ao lado do nome da página para abrir o menu de opções. 
-
-    3. Selecione a opção Traduzir (atenção: não clique em “Traduzir esta página”). 
-
-    4. Uma janela será exibida com os idiomas disponíveis para tradução. Marque os idiomas desejados (por exemplo, inglês e espanhol) e confirme. 
-
-    5. As páginas traduzidas aparecerão na mesma estrutura/hierarquia em que a página original foi criada, agora também nos outros idiomas. 
-
-    6. Para editar o conteúdo da página traduzida: 
-       * Encontre a página no idioma desejado na listagem. 
-       * Clique novamente nos três pontos ao lado do item e selecione Editar (ou clique diretamente sobre o nome da página). 
-       * Insira o conteúdo no idioma correspondente. 
-       * Após finalizar a edição, clique em Publicar para disponibilizar a tradução.
+**Como traduzir uma página:**
+1. Após criar a página em português, localize-a na listagem de páginas.
+2. Clique nos três pontos ao lado do nome da página para abrir o menu de opções. 
+3. Selecione a opção Traduzir (atenção: não clique em “Traduzir esta página”). 
+4. Uma janela será exibida com os idiomas disponíveis para tradução. Marque os idiomas desejados (por exemplo, inglês e espanhol) e confirme. 
+5. As páginas traduzidas aparecerão na mesma estrutura/hierarquia em que a página original foi criada, agora também nos outros idiomas. 
+6. Para editar o conteúdo da página traduzida: 
+  * Encontre a página no idioma desejado na listagem. 
+  * Clique novamente nos três pontos ao lado do item e selecione Editar (ou clique diretamente sobre o nome da página). 
+  * Insira o conteúdo no idioma correspondente. 
+  * Após finalizar a edição, clique em Publicar para disponibilizar a tradução.
