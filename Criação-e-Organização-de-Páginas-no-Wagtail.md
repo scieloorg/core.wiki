@@ -1,6 +1,7 @@
 ### **1. Acessando as Páginas**
 
 Para acessar as páginas do seu site Wagtail:
+
     • No menu lateral à esquerda, clique em Páginas. 
     • Clique em “Welcome to your new Wagtail Site!” (PORTUGUÊS BRASIL).
 
