@@ -84,5 +84,5 @@ Para acessar as páginas do seu site Wagtail:
 Em vez disso, edite a referência do documento existente:
 Clique em **“Editar este documento”**.
 <img width="1740" height="1213" alt="image" src="https://github.com/user-attachments/assets/522d6299-cc7d-48c6-a47d-000e9dd48d57" />
-Em seguida, clique em **“Alterar este documento”** e faça o upload da nova versão do arquivo.
+Em seguida, clique em “Alterar este documento” e faça o upload da nova versão do arquivo.
 <img width="1740" height="1213" alt="image" src="https://github.com/user-attachments/assets/54f7191d-4071-48f5-94eb-2afea4d1fb4e" />
