@@ -74,3 +74,15 @@ Para acessar as páginas do seu site Wagtail:
   * Clique novamente nos três pontos ao lado do item e selecione Editar (ou clique diretamente sobre o nome da página). 
   * Insira o conteúdo no idioma correspondente. 
   * Após finalizar a edição, clique em Publicar para disponibilizar a tradução.
+
+### **6. Inserir um novo oi editar  documento na página.
+1. No formulário de edição da página, localize o campo Attached document.
+   Para inserir um novo documento, clique em “Escolha um documento”. Será aberta uma janela onde você pode:
+      * Selecionar um documento que já foi previamente carregado no sistema; ou
+      * Enviar um novo documento para a biblioteca de documentos.
+2. Para substituir um documento por uma versão mais atualizada (ou seja, o mesmo documento, porém com alterações no conteúdo), não é  necessário enviar um novo arquivo.
+Em vez disso, edite a referência do documento existente:
+Clique em **“Editar este documento”**.
+<img width="1740" height="1213" alt="image" src="https://github.com/user-attachments/assets/522d6299-cc7d-48c6-a47d-000e9dd48d57" />
+Em seguida, clique em **“Alterar este documento”** e faça o upload da nova versão do arquivo.
+<img width="1740" height="1213" alt="image" src="https://github.com/user-attachments/assets/54f7191d-4071-48f5-94eb-2afea4d1fb4e" />
