@@ -1,4 +1,4 @@
-### ISSN Scielo 
+### ISSN Journal 
 Contém dados oficiais da base ISSN, não são dados que cabem a ninguém modificar exceto a instituição do ISSN. Você poderia questionar porque separar... O motivo é que podemos ter nesta lista inclusive títulos que não participam das coleções para fins de bibliometria ou outro propósito.
 
 ***
